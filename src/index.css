@@ -4,25 +4,27 @@
 
 @layer base {
   :root {
-    --background: 24 33% 97%;
-    --foreground: 160 16% 13%;
-    --card: 0 0% 100%;
-    --card-foreground: 160 16% 13%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 160 16% 13%;
-    --primary: 344 45% 40%;
-    --primary-foreground: 30 40% 97%;
-    --secondary: 150 14% 92%;
-    --secondary-foreground: 160 16% 13%;
-    --muted: 24 20% 94%;
-    --muted-foreground: 25 10% 30%;
-    --accent: 152 24% 24%;
-    --accent-foreground: 30 40% 96%;
-    --destructive: 0 72% 45%;
-    --destructive-foreground: 30 40% 97%;
-    --border: 24 15% 88%;
-    --input: 24 15% 88%;
-    --ring: 344 45% 40%;
+    --background: 40 30% 93%;
+    --foreground: 90 3% 27%;
+    --card: 40 33% 97%;
+    --card-foreground: 90 3% 27%;
+    --popover: 40 33% 97%;
+    --popover-foreground: 90 3% 27%;
+    --primary: 109 12% 30%;
+    --primary-foreground: 40 30% 95%;
+    --secondary: 13 29% 87%;
+    --secondary-foreground: 90 3% 27%;
+    --muted: 34 30% 86%;
+    --muted-foreground: 90 5% 38%;
+    --accent: 90 3% 27%;
+    --accent-foreground: 40 30% 95%;
+    --destructive: 0 45% 40%;
+    --destructive-foreground: 40 30% 95%;
+    --border: 34 20% 80%;
+    --input: 34 20% 80%;
+    --ring: 109 12% 30%;
+    --blush: 5 25% 42%;
+    --sage: 109 7% 49%;
     --radius: 0.75rem;
   }
 }
@@ -73,6 +75,10 @@
 
   .arch {
     border-radius: 999px 999px 24px 24px;
+  }
+
+  .text-blush {
+    color: hsl(var(--blush));
   }
 
   .text-balance {

@@ -58,7 +58,7 @@ export function About() {
               className="reveal rounded-3xl border border-white/10 bg-white/5 p-6 transition-colors hover:bg-white/10"
               style={{ transitionDelay: `${(i % 3) * 60}ms` }}
             >
-              <f.icon className="mb-4 h-8 w-8 text-rose-200" aria-hidden="true" />
+              <f.icon className="mb-4 h-8 w-8 text-[#DCC4C2]" aria-hidden="true" />
               <h3 className="text-lg font-bold">{f.title}</h3>
               <p className="mt-2 text-sm leading-relaxed text-accent-foreground/75">{f.text}</p>
             </div>
@@ -70,7 +70,7 @@ export function About() {
             href={VK_WRITE}
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-full bg-primary px-8 py-4 text-base font-bold text-primary-foreground transition-all hover:-translate-y-0.5 hover:shadow-xl hover:shadow-black/30 active:translate-y-0"
+            className="rounded-full bg-[#DCC4C2] px-8 py-4 text-base font-bold text-[#454743] transition-all hover:-translate-y-0.5 hover:bg-[#E8D9D5] hover:shadow-xl hover:shadow-black/30 active:translate-y-0"
           >
             Оформить заказ
           </a>

@@ -22,7 +22,7 @@ export function Hero() {
           </p>
           <h1 className="text-balance text-4xl font-bold leading-[1.15] md:text-6xl">
             Авторские букеты, собранные{" "}
-            <em className="text-primary">со всей душой</em>
+            <em className="text-blush">со всей душой</em>
           </h1>
           <p className="mt-6 max-w-md text-lg text-muted-foreground">
             Свежие цветы каждый день, фирменная упаковка и средство для продления

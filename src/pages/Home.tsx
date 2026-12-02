@@ -1,4 +1,5 @@
 import { useReveal } from "@/hooks/use-reveal";
+import { Lightbox } from "@/components/Lightbox";
 import { Header } from "@/sections/Header";
 import { Hero } from "@/sections/Hero";
 import { Catalog } from "@/sections/Catalog";
@@ -23,6 +24,7 @@ export default function Home() {
         <Contacts />
       </main>
       <Footer />
+      <Lightbox />
     </div>
   );
 }

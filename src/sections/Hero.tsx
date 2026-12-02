@@ -71,10 +71,6 @@ export function Hero() {
               loading="eager"
             />
           </div>
-          <div className="absolute -bottom-5 left-1/2 w-max -translate-x-1/2 rounded-2xl border border-border bg-card px-6 py-4 shadow-xl">
-            <p className="font-display text-lg font-semibold">Более 6 видов букетов</p>
-            <p className="text-sm text-muted-foreground">в актуальной онлайн-витрине</p>
-          </div>
         </div>
       </div>
     </section>

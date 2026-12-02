@@ -10,7 +10,6 @@ export const HOURS = "Ежедневно с 09:00 до 21:00";
 export interface Product {
   id: number;
   name: string;
-  price: string;
   composition: string[];
   image: string;
 }
@@ -19,48 +18,43 @@ export const products: Product[] = [
   {
     id: 1,
     name: "Букет №1 с альстромерией",
-    price: "3 790 ₽",
     composition: ["Альстромерия", "Эуфорбия", "Рускус", "Фирменная упаковка"],
     image: "images/product-1.jpg",
   },
   {
     id: 2,
     name: "Букет №2 с хризантемой и голубой гипсофилой",
-    price: "2 950 ₽",
     composition: ["Хризантема кустовая", "Гипсофила", "Рускус", "Фирменная упаковка"],
     image: "images/product-2.jpg",
   },
   {
     id: 3,
     name: "Букет №3 с кустовой розой и альстромерией",
-    price: "4 250 ₽",
     composition: ["Кустовая роза", "Альстромерия", "Рускус", "Фирменная упаковка"],
     image: "images/product-3.jpg",
   },
   {
     id: 4,
     name: "Букет №4 с хризантемой и зелёной гипсофилой",
-    price: "2 950 ₽",
     composition: ["Хризантема кустовая", "Гипсофила", "Рускус", "Фирменная упаковка"],
     image: "images/product-4.jpg",
   },
   {
     id: 5,
     name: "Букет №5 с хризантемой и лагурусом",
-    price: "3 050 ₽",
     composition: ["Хризантема кустовая", "Лагурус", "Рускус", "Фирменная упаковка"],
     image: "images/product-5.jpg",
   },
   {
     id: 6,
     name: "Букет №6 с астрой",
-    price: "5 160 ₽",
     composition: ["Астра", "Хризантема кустовая", "Хлопок", "Альстромерия", "Гипсофила", "Рускус"],
     image: "images/product-6.jpg",
   },
 ];
 
 export const galleryImages: string[] = [
+  "images/gallery-11.jpg",
   "images/gallery-1.jpg",
   "images/gallery-2.jpg",
   "images/gallery-3.jpg",
@@ -71,7 +65,6 @@ export const galleryImages: string[] = [
   "images/gallery-8.jpg",
   "images/gallery-9.jpg",
   "images/gallery-10.jpg",
-  "images/gallery-11.jpg",
 ];
 
 export interface Article {

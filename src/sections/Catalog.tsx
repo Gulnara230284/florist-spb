@@ -1,5 +1,8 @@
 import { MessageCircle } from "lucide-react";
 import { products, VK_WRITE } from "@/data";
+import { openLightbox } from "@/components/Lightbox";
+
+const productImages = products.map((p) => p.image);
 
 export function Catalog() {
   return (
@@ -11,8 +14,8 @@ export function Catalog() {
           </p>
           <h2 className="text-3xl font-bold md:text-5xl">Каталог букетов</h2>
           <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-            Актуальные композиции из свежих цветов. Стоимость указана на момент
-            публикации — точную цену уточняйте при заказе.
+            Актуальные композиции из свежих цветов. Стоимость ориентировочная —
+            уточняйте при заказе.
           </p>
         </div>
 
@@ -23,17 +26,21 @@ export function Catalog() {
               className="reveal group flex flex-col overflow-hidden rounded-3xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-xl"
               style={{ transitionDelay: `${(i % 3) * 60}ms` }}
             >
-              <div className="relative overflow-hidden">
+              <button
+                type="button"
+                className="relative cursor-zoom-in overflow-hidden"
+                onClick={() =>
+                  openLightbox({ images: productImages, index: i, alt: product.name })
+                }
+                aria-label={`Увеличить фото: ${product.name}`}
+              >
                 <img
                   src={product.image}
                   alt={product.name}
                   loading="lazy"
                   className="aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-                <span className="absolute right-4 top-4 rounded-full bg-card/95 px-4 py-1.5 text-lg font-extrabold text-primary shadow">
-                  {product.price}
-                </span>
-              </div>
+              </button>
               <div className="flex flex-1 flex-col p-5">
                 <h3 className="font-display text-xl font-semibold leading-snug">
                   {product.name}
